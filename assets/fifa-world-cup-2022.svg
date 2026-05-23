@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="360" height="120" viewBox="0 0 360 120" role="img" aria-labelledby="title desc">
+  <title id="title">FIFA World Cup Qatar 2022 badge</title>
+  <desc id="desc">A clean wordmark-style badge for FIFA World Cup Qatar 2022 spectator services experience.</desc>
+  <rect width="360" height="120" rx="18" fill="#ffffff"/>
+  <g transform="translate(24 22)" font-family="Arial, Helvetica, sans-serif">
+    <text x="0" y="28" fill="#5d174f" font-size="28" font-weight="800">FIFA WORLD CUP</text>
+    <text x="0" y="58" fill="#8a1538" font-size="25" font-weight="700">Qatar 2022</text>
+    <text x="0" y="82" fill="#5d174f" font-size="12" font-weight="700" letter-spacing="2">SPECTATOR SERVICES</text>
+  </g>
+  <g transform="translate(255 19)">
+    <path d="M41 4 C18 14 14 38 29 54 C44 70 72 68 80 43 C88 18 66 -6 41 4 Z" fill="none" stroke="#8a1538" stroke-width="7"/>
+    <path d="M38 20 C54 30 59 46 50 67" fill="none" stroke="#5d174f" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="35" cy="76" r="8" fill="#8a1538"/>
+  </g>
+</svg>

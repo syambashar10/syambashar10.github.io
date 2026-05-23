@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Mohd Soad Bin Bashar, a fresh Data Science and Artificial Intelligence graduate focused on analytics, machine learning, NLP, and applied AI research."
+    />
+    <title>Mohd Soad Bin Bashar | Data Science & Applied AI</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <a class="brand" href="#home" aria-label="Go to home section">Mohd Soad Bin Bashar</a>
+
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#achievements">Achievements</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="cloud cloud-one" aria-hidden="true"></div>
+        <div class="cloud cloud-two" aria-hidden="true"></div>
+
+        <div class="hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Doha, Qatar · Data Science & Applied AI</p>
+            <h1>Mohd Soad Bin Bashar</h1>
+            <p class="hero-headline">Fresh Data Science & AI graduate building practical AI, analytics, and decision-support systems.</p>
+            <p class="hero-text">
+              I’m a fresh Data Science and Artificial Intelligence graduate from the University of Doha for Science and Technology,
+              focused on machine learning, NLP, analytics, and applied AI research. I build practical systems that turn complex
+              data into clearer decisions.
+            </p>
+
+            <div class="hero-actions" aria-label="Primary actions">
+              <a class="button primary" href="#projects">View Projects</a>
+              <a class="button secondary" href="#contact">Contact Me</a>
+              <!-- TODO: Replace this file with the latest CV before publishing. -->
+              <a class="button secondary" href="./assets/Mohd_Soad_Bin_Bashar_CV.pdf" target="_blank" rel="noreferrer">Download CV</a>
+            </div>
+          </div>
+
+          <aside class="hero-visual reveal" aria-label="Areas of work">
+            <p>Focus areas</p>
+            <ul>
+              <li>AI Research</li>
+              <li>Machine Learning</li>
+              <li>NLP</li>
+              <li>Dashboards</li>
+              <li>Healthcare AI</li>
+              <li>Remote Sensing</li>
+            </ul>
+          </aside>
+        </div>
+
+        <section class="signal-game reveal" aria-labelledby="signal-title">
+          <div class="game-copy">
+            <p class="eyebrow">Signal Sorter</p>
+            <h2 id="signal-title">Quick break: spot the useful signals.</h2>
+            <p>Click Data, Insight, and Signal. Avoid Noise, Bias, and Error.</p>
+          </div>
+
+          <div class="game-card">
+            <div class="game-topline">
+              <div><span>Score</span><strong id="signal-score">0</strong></div>
+              <div><span>Time</span><strong id="signal-time">30</strong></div>
+              <div><span>Status</span><strong id="signal-status">Ready</strong></div>
+            </div>
+
+            <div class="game-board" id="signal-board" aria-live="polite" aria-label="Signal Sorter game area">
+              <p class="game-placeholder">Press Start.</p>
+            </div>
+
+            <div class="game-actions">
+              <button class="button primary small" type="button" id="game-start">Start</button>
+              <button class="button secondary small" type="button" id="game-reset">Reset</button>
+            </div>
+          </div>
+        </section>
+      </section>
+
+      <section class="section" id="about">
+        <div class="section-heading reveal">
+          <p class="eyebrow">About</p>
+          <h2>Useful, interpretable AI grounded in real data.</h2>
+        </div>
+
+        <div class="about-layout">
+          <article class="content-card reveal">
+            <p>
+              I’m a fresh Data Science and Artificial Intelligence graduate from UDST with hands-on experience across machine
+              learning, NLP, healthcare AI, remote sensing dataset work, dashboarding, and research-oriented experimentation.
+              My work usually sits between data preparation, model evaluation, explainability, and building tools that people
+              can actually use.
+            </p>
+          </article>
+
+          <article class="education-card reveal">
+            <p class="eyebrow">Education</p>
+            <h3>University of Doha for Science and Technology</h3>
+            <p>B.A.Sc. in Data Science and Artificial Intelligence</p>
+            <dl>
+              <div><dt>GPA</dt><dd>3.54/4.0</dd></div>
+              <div><dt>Location</dt><dd>Doha, Qatar</dd></div>
+              <div><dt>Graduated</dt><dd>2026</dd></div>
+            </dl>
+          </article>
+        </div>
+
+      </section>
+
+      <section class="section" id="experience">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Experience</p>
+          <h2>Research and applied technical work.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-card reveal">
+            <div class="timeline-meta">
+              <span>Apr 2025 - Present</span>
+            </div>
+            <h3>Machine Learning Researcher - Automating Referral Categorization Using LLMs</h3>
+            <p class="role-org">University of Doha for Science and Technology</p>
+            <ul>
+              <li>Developed an LLM-based workflow for medical referral classification.</li>
+              <li>Worked on specialty and triage categorization from clinical text.</li>
+              <li>Improved preprocessing, prompt design, evaluation, and error analysis.</li>
+              <li>Explored reliability, explainability, bias, and deployment considerations for healthcare AI.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-card reveal">
+            <div class="timeline-meta">
+              <span>Apr 2026 - Present</span>
+            </div>
+            <h3>AI / Research Intern - Benchmarking and Review of Remote Sensing Disaster Datasets</h3>
+            <p class="role-org">Qatar Computing Research Institute / QCRI</p>
+            <ul>
+              <li>Reviewed disaster remote sensing datasets and benchmarking requirements.</li>
+              <li>Parsed JSON annotations, building polygons, bounding boxes, and damage labels.</li>
+              <li>Organized metadata and computed dataset-level statistics for benchmarking readiness.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-card reveal">
+            <div class="timeline-meta">
+              <span>May 2025 - Oct 2025</span>
+            </div>
+            <h3>Artificial Intelligence Researcher - Text Watermarking for LLMs</h3>
+            <p class="role-org">Qatar Computing Research Institute / QCRI</p>
+            <ul>
+              <li>Contributed to research on generative text watermarking and detection.</li>
+              <li>Reviewed watermarking, paraphrasing, and adversarial attack papers.</li>
+              <li>Built Python scripts for experimentation, benchmarking, dataset processing, and model behavior analysis.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-card reveal">
+            <div class="timeline-meta">
+              <span>Dec 2023 - Present</span>
+            </div>
+            <h3>Facilities Operations and Customer Service Admin</h3>
+            <p class="role-org">University of Doha for Science and Technology</p>
+            <ul>
+              <li>Supported facility operations and customer service for students, staff, and campus users.</li>
+              <li>Created Excel reports and dashboard-style summaries to track service activity, customer patterns, and operational issues.</li>
+              <li>Analyzed low-customer periods, recurring concerns, and service bottlenecks to identify improvement opportunities.</li>
+              <li>Helped translate operational data into practical recommendations for better customer experience and service planning.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-card reveal">
+            <div class="timeline-meta">
+              <span>Aug 2023 - Jan 2024</span>
+            </div>
+            <h3>Student Teaching Assistant - Statistics</h3>
+            <p class="role-org">University of Doha for Science and Technology</p>
+            <ul>
+              <li>Supported students in probability, hypothesis testing, regression, and statistical inference.</li>
+              <li>Helped explain statistical concepts and strengthen students’ quantitative reasoning.</li>
+            </ul>
+          </article>
+
+          <article class="timeline-card reveal">
+            <div class="timeline-meta">
+              <span>Nov 2022 - Jan 2023</span>
+            </div>
+            <h3>Team Leader & Manager - Spectator Services</h3>
+            <p class="role-org">FIFA World Cup 2022</p>
+            <ul>
+              <li>Supervised teams during high-volume event operations.</li>
+              <li>Supported smooth spectator service delivery and on-ground coordination.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected systems and analysis work.</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card featured-project reveal">
+            <p class="project-category">Healthcare AI</p>
+            <h3>Interpretable Multi-Agent ICU Decision Support System</h3>
+            <p>Built a healthcare AI prototype for early sepsis risk prediction and clinician-facing decision support. The system combined machine learning, explainability, retrieval-augmented generation, safety validation, and dashboard presentation.</p>
+            <ul>
+              <li>Built an hourly ICU risk prediction pipeline using MIMIC-IV data.</li>
+              <li>Used XGBoost for sepsis risk prediction and SHAP for patient-specific explanations.</li>
+              <li>Designed an agentic workflow for explanation, evidence retrieval, and recommendation support.</li>
+              <li>Added guardrail validation to keep outputs safe, cautious, and decision-support focused.</li>
+              <li>Presented risk scores, key drivers, and validated outputs in a dashboard.</li>
+            </ul>
+            <p class="tech-line">XGBoost · SHAP · LangGraph · RAG · LLMs · Healthcare AI · Dashboarding</p>
+            <div class="card-actions">
+              <a href="./assets/sepsis-prediction-poster.jpg" target="_blank" rel="noreferrer">View Poster</a>
+              <!-- TODO: Add GitHub link when the repository is public. -->
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <p class="project-category">Clinical NLP</p>
+            <h3>Automating Referral Categorization Using LLMs</h3>
+            <p>Built an LLM-based workflow for classifying medical referrals by specialty and triage category from clinical text, with focus on preprocessing, prompt design, structured outputs, evaluation, and error analysis.</p>
+            <ul>
+              <li>Designed prompts and structured output parsing for clinical referral text.</li>
+              <li>Improved preprocessing and evaluation methodology.</li>
+              <li>Performed error analysis for classification consistency.</li>
+              <li>Considered reliability, bias, and explainability in healthcare AI.</li>
+            </ul>
+            <p class="tech-line">LLMs · NLP · Clinical Text · Prompting · Evaluation · Python</p>
+            <!-- TODO: Add project links when available. -->
+          </article>
+
+          <article class="project-card reveal">
+            <p class="project-category">Remote Sensing</p>
+            <h3>Remote Sensing Dataset Benchmarking and Review</h3>
+            <p>Working on reviewing and preparing disaster remote sensing datasets for benchmarking by parsing JSON annotations, inspecting satellite imagery, converting polygons and bounding boxes, organizing metadata, and computing dataset-level statistics.</p>
+            <ul>
+              <li>Inspected satellite imagery and annotation structures.</li>
+              <li>Parsed building polygons and damage labels.</li>
+              <li>Converted annotations into analysis-friendly formats.</li>
+              <li>Generated class distributions and image-level statistics.</li>
+            </ul>
+            <p class="tech-line">Remote Sensing · xView2 · xBD · JSON · Polygons · Data Engineering</p>
+            <!-- TODO: Add project links when available. -->
+          </article>
+
+          <article class="project-card reveal">
+            <p class="project-category">NLP Safety</p>
+            <h3>Data-Driven Safety System for Construction Sites</h3>
+            <p>Developed an NLP-based safety recommendation system for construction environments using Sentence Transformers, MPNet embeddings, and XGBoost.</p>
+            <ul>
+              <li>Built a text cleaning, embedding, classification, and ranking pipeline.</li>
+              <li>Achieved 83% classification accuracy.</li>
+              <li>Reached MRR 0.92 and MAP 0.89 for ranking performance.</li>
+              <li>Generated evidence-based safety recommendations for proactive risk identification.</li>
+            </ul>
+            <p class="tech-line">NLP · XGBoost · Sentence Transformers · MPNet · Ranking</p>
+            <!-- TODO: Add project links when available. -->
+          </article>
+
+          <article class="project-card reveal">
+            <p class="project-category">Recruitment AI</p>
+            <h3>SmartHire AI</h3>
+            <p>Built a local AI-assisted CV screening and ranking workflow for recruiter decision support.</p>
+            <ul>
+              <li>Combined TF-IDF similarity, semantic retrieval, and local LLM extraction.</li>
+              <li>Generated candidate summaries, missing skills, interview questions, and recruiter-facing explanations.</li>
+              <li>Supported privacy-preserving local inference with Ollama.</li>
+              <li>Exported ranked candidate outputs for downstream review.</li>
+            </ul>
+            <p class="tech-line">Streamlit · Ollama · Gemma · TF-IDF · Scikit-learn · Pandas</p>
+            <div class="card-actions">
+              <a href="./assets/SmartHire_AI_Final_Document.pdf" target="_blank" rel="noreferrer">View Document</a>
+              <!-- TODO: Add GitHub link when the repository is public. -->
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <p class="project-category">Business Analytics</p>
+            <h3>SQL Sales & Customer Insights Dashboard</h3>
+            <p>Built an SQL-driven analytics workflow for sales and customer reporting, turning transactional data into business metrics and Power BI dashboard views.</p>
+            <ul>
+              <li>Cleaned, joined, and aggregated sales, customer, product, and transaction data.</li>
+              <li>Used filters, grouping, joins, calculated fields, and window functions.</li>
+              <li>Tracked revenue trends, category performance, customer behavior, and KPIs.</li>
+              <li>Designed dashboard views for non-technical users.</li>
+            </ul>
+            <p class="tech-line">SQL · Excel · Power BI · Data Cleaning · Window Functions · KPI Design</p>
+            <!-- TODO: Add project links when available. -->
+          </article>
+
+          <article class="project-card reveal">
+            <p class="project-category">Data Analysis</p>
+            <h3>Impact of Music on Mental Health</h3>
+            <p>Analyzed a Kaggle dataset on music listening and self-reported mental-health scores using Python, regression, and Power BI.</p>
+            <ul>
+              <li>Cleaned 736 rows and 33 features before analysis.</li>
+              <li>Compared genre, listening hours, age, and mental-health indicators.</li>
+              <li>Built an OLS regression model on 697 complete observations.</li>
+              <li>Found significant associations for depression, insomnia, and OCD in the regression setting.</li>
+            </ul>
+            <p class="tech-line">Python · Pandas · Seaborn · ANOVA · OLS Regression · Power BI</p>
+            <div class="card-actions">
+              <a href="./assets/music-mental-health-presentation.pptx">Presentation</a>
+              <a href="./assets/music-mental-health-analysis.ipynb">Notebook</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <p class="project-category">Localization</p>
+            <h3>Indoor Localization Using Wi-Fi Fingerprinting</h3>
+            <p>Built an indoor positioning pipeline using WLAN fingerprinting on the UJIIndoorLoc dataset.</p>
+            <ul>
+              <li>Used 19,937 location instances with 520 Wi-Fi RSSI features.</li>
+              <li>Replaced missing RSSI values, scaled features, and applied PCA with 95% variance retained.</li>
+              <li>Tuned SVM reached 100% building accuracy and 92% floor accuracy.</li>
+              <li>Tuned CNN regression improved coordinate prediction for latitude and longitude.</li>
+            </ul>
+            <p class="tech-line">UJIIndoorLoc · RSSI · SVM · CNN · MLPRegressor · PCA · MinMaxScaler</p>
+            <div class="card-actions">
+              <a href="./assets/indoor-localization-presentation.pptx">Presentation</a>
+              <!-- TODO: Add GitHub link when the repository is public. -->
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>Tools and methods I use.</h2>
+        </div>
+
+        <div class="skills-list reveal">
+          <article>
+            <h3>Languages</h3>
+            <p>Python · SQL · Java</p>
+          </article>
+          <article>
+            <h3>Machine Learning</h3>
+            <p>scikit-learn · PyTorch · TensorFlow · XGBoost · Classification · Regression · Model Evaluation</p>
+          </article>
+          <article>
+            <h3>AI / NLP</h3>
+            <p>LLMs · RAG · Prompt Engineering · Sentence Transformers · TF-IDF · Structured Output Parsing · Error Analysis</p>
+          </article>
+          <article>
+            <h3>Analytics</h3>
+            <p>Power BI · Excel · EDA · Dashboarding · Data Visualization · Data Storytelling</p>
+          </article>
+          <article>
+            <h3>Data / Research</h3>
+            <p>Pandas · NumPy · Matplotlib · Seaborn · Jupyter Notebook · Google Colab · Git · VS Code</p>
+          </article>
+          <article>
+            <h3>Specialized Areas</h3>
+            <p>Healthcare AI · Explainability · SHAP · Remote Sensing Datasets · Annotation Parsing · Benchmarking</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="achievements">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Beyond Projects</p>
+          <h2>Activities, certifications, and leadership.</h2>
+        </div>
+
+        <div class="achievement-grid">
+          <article class="content-card reveal">
+            <h3>Hackathons & competitions</h3>
+            <p>Participated in Microsoft Datathon, Carnegie Mellon Reboot the Earth, Salesforce Hackathon, and QIC Hackathon.</p>
+          </article>
+          <article class="content-card reveal">
+            <h3>Certifications</h3>
+            <p>Palo Alto Networks Cybersecurity Foundations, CITI Biomedical Responsible Conduct of Research, and CITI Data or Specimens Only Research.</p>
+          </article>
+          <article class="content-card reveal">
+            <h3>Leadership & operations</h3>
+            <p>Built coordination and service experience through FIFA World Cup spectator services and university operations work.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="contact-card reveal">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h2>Let’s connect.</h2>
+            <p>
+              I’m open to full-time roles, internships, research opportunities, collaborations, and projects in machine learning,
+              NLP, analytics, healthcare AI, remote sensing, and applied AI systems.
+            </p>
+          </div>
+
+          <div class="contact-details" aria-label="Contact details">
+            <a href="mailto:basharsoad@gmail.com">basharsoad@gmail.com</a>
+            <span>Doha, Qatar</span>
+            <a href="https://www.linkedin.com/in/mohd-soad-bin-bashar-37a915302/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://github.com/syambashar10" target="_blank" rel="noreferrer">GitHub</a>
+            <a class="button primary" href="mailto:basharsoad@gmail.com">Email Me</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Mohd Soad Bin Bashar</p>
+      <a href="#home">Back to top</a>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
