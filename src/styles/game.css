@@ -1,0 +1,22 @@
+/* The original Signal Sorter, with stable targets for touch and keyboard play. */
+.signal-game { display: grid; grid-template-columns: .8fr 1.2fr; gap: 30px; align-items: center; margin-top: 26px; padding: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: #ffffff8c; }
+.game-copy .eyebrow { margin-bottom: 9px; }
+.game-copy h2 { margin-bottom: 12px; font-size: 1.65rem; }
+.game-copy p { font-size: .94rem; }
+.game-copy .game-hint, .game-hint { color: var(--soft); font-size: .8rem; line-height: 1.6; }
+.game-card { min-width: 0; }
+.game-topline { display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; margin: 0 0 12px; }
+.game-topline div { padding: 0 10px; border-left: 1px solid var(--line); }
+.game-topline div:first-child { padding-left: 0; border: 0; }
+.game-topline dt { font-size: .75rem; color: var(--soft); }
+.game-topline dd { margin: 1px 0 0; font-size: 1rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.game-topline small { margin-left: 3px; color: var(--soft); font-size: .75rem; font-weight: 500; }
+.game-board { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); align-content: center; gap: 9px; min-height: 132px; padding: 12px; border: 1px solid var(--line); border-radius: 14px; background: linear-gradient(135deg, white, #f1f6fb); }
+.game-placeholder { grid-column: 1 / -1; margin: 0; text-align: center; color: var(--soft); font-size: .9rem; }
+.signal-token { position: relative; display: flex; justify-content: center; align-items: center; gap: 5px; min-height: 44px; padding: 6px; border: 1px solid var(--line-strong); border-radius: 10px; background: white; color: var(--text); font-size: .875rem; font-weight: 600; }
+.signal-token small { color: var(--soft); font-size: .75rem; font-weight: 400; }
+.signal-token:hover:not([aria-disabled='true']) { border-color: var(--accent); background: #edf4fb; }
+.signal-token[aria-disabled='true'] { cursor: default; }
+.signal-token[data-result='correct'] { background: #eaf5ee; color: #2c674a; border-color: #aacfb9; opacity: 1; }
+.signal-token[data-result='incorrect'] { background: #fbeded; color: #943e42; border-color: #e1b5b8; opacity: 1; }
+.game-actions { display: flex; gap: 9px; margin-top: 12px; }

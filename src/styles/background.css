@@ -1,0 +1,96 @@
+/* A research sketchbook: paper, contour drawings, and quiet margin marks.
+   All artwork is decorative. No canvas, scroll listeners, or animation loop. */
+body {
+  position: relative;
+  isolation: isolate;
+  background-color: #f8fafc;
+  background-image: url('../../assets/backgrounds/paper.svg'),
+    radial-gradient(ellipse 760px 620px at 0 240px, #dceaf9, transparent 80%),
+    linear-gradient(180deg, #f5f9fd 0%, #f9fafb 24%, #f0f5fa 48%, #fafbf9 74%, #edf3fa 100%);
+}
+main { position: relative; isolation: isolate; }
+main::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: url('../../assets/backgrounds/margin-trace.svg') left top / 100px 1120px repeat-y,
+    url('../../assets/backgrounds/margin-trace.svg') right 470px / 100px 1120px repeat-y;
+}
+main > .section { position: relative; isolation: isolate; }
+main > .section::before {
+  content: '';
+  position: absolute;
+  inset: 0 -14px;
+  z-index: -1;
+  pointer-events: none;
+  background-repeat: no-repeat;
+}
+.hero::before {
+  background-image: url('../../assets/backgrounds/contours.svg');
+  background-position: right -25px top -70px;
+  background-size: 460px auto;
+  mask-image: linear-gradient(90deg, transparent 77%, black 94%);
+}
+#about::before {
+  background-image: radial-gradient(ellipse at 80% 55%, #dbe9f6b3, transparent 68%);
+}
+#experience::before {
+  background-image: linear-gradient(90deg, #e3edf766, transparent 24%),
+    url('../../assets/backgrounds/contours.svg');
+  background-position: center, right -80px bottom 20px;
+  background-size: 100% 100%, 360px auto;
+  mask-image: linear-gradient(90deg, black, transparent 22%, transparent 86%, #0007);
+}
+#projects::before {
+  background-image: linear-gradient(180deg, #e8f0f9b3, #ffffff80 70%, transparent);
+  background-size: 100% 100%;
+  mask-image: linear-gradient(90deg, transparent, black 15%, black 85%, transparent);
+}
+#skills::before {
+  background-image: url('../../assets/backgrounds/contours.svg'),
+    radial-gradient(ellipse at 75% 30%, #d8e8f6a1, transparent 72%);
+  background-position: right -30px top -30px, center;
+  background-size: 300px auto, 100% 100%;
+  mask-image: linear-gradient(90deg, #0005, #0003 65%, black 98%);
+}
+#achievements::before {
+  background-image: radial-gradient(ellipse at 20% 50%, #e2ebf3bf, transparent 75%);
+}
+#contact::before {
+  background-image: url('../../assets/backgrounds/contours.svg');
+  background-position: right -45px bottom -60px;
+  background-size: 440px auto;
+}
+/* Small registration tabs give the long page a rhythm without extra headings. */
+main > .section + .section::after {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: 0;
+  width: 34px;
+  height: 3px;
+  background: var(--accent);
+  pointer-events: none;
+}
+#projects::after, #contact::after { background: var(--note); }
+.site-header { background-color: #f8fafcf2; }
+
+@media (max-width: 1319px) {
+  main::before { display: none; }
+}
+@media (max-width: 760px) {
+  .hero::before {
+    background-position: right -90px top -5px, center;
+    background-size: 320px auto, 100% 100%;
+    mask-image: linear-gradient(180deg, #0009, transparent 430px);
+  }
+  #skills::before { background-image: radial-gradient(ellipse at 100% 25%, #dceaf7a1, transparent 70%); }
+  #experience::before { background-image: linear-gradient(90deg, #e3edf766, transparent 25%); }
+  #contact::before { opacity: .45; }
+}
+@media print {
+  body { background: white; }
+  main::before, main > .section::before, main > .section::after { display: none; }
+}

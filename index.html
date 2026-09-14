@@ -1,439 +1,788 @@
-<!DOCTYPE html>
+<!doctype html>
+<!-- Generated from src/data and src/templates by npm run build. Edit those source files. -->
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
-      content="Portfolio of Mohd Soad Bin Bashar, a fresh Data Science and Artificial Intelligence graduate focused on analytics, machine learning, NLP, and applied AI research."
-    />
-    <title>Mohd Soad Bin Bashar | Data Science & Applied AI</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./styles.css" />
-  </head>
-  <body>
-    <header class="site-header" id="top">
-      <a class="brand" href="#home" aria-label="Go to home section">Mohd Soad Bin Bashar</a>
-
-      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav">
-        <span></span>
-        <span></span>
-        <span></span>
-      </button>
-
-      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#projects">Projects</a>
-        <a href="#skills">Skills</a>
-        <a href="#achievements">Achievements</a>
-        <a href="#contact">Contact</a>
-      </nav>
-    </header>
-
-    <main>
-      <section class="hero section" id="home">
-        <div class="cloud cloud-one" aria-hidden="true"></div>
-        <div class="cloud cloud-two" aria-hidden="true"></div>
-
-        <div class="hero-grid">
-          <div class="hero-copy reveal">
-            <p class="eyebrow">Doha, Qatar · Data Science & Applied AI</p>
-            <h1>Mohd Soad Bin Bashar</h1>
-            <p class="hero-headline">Fresh Data Science & AI graduate building practical AI, analytics, and decision-support systems.</p>
-            <p class="hero-text">
-              I’m a fresh Data Science and Artificial Intelligence graduate from the University of Doha for Science and Technology,
-              focused on machine learning, NLP, analytics, and applied AI research. I build practical systems that turn complex
-              data into clearer decisions.
-            </p>
-
-            <div class="hero-actions" aria-label="Primary actions">
-              <a class="button primary" href="#projects">View Projects</a>
-              <a class="button secondary" href="#contact">Contact Me</a>
-              <!-- TODO: Replace this file with the latest CV before publishing. -->
-              <a class="button secondary" href="./assets/Mohd_Soad_Bin_Bashar_CV.pdf" target="_blank" rel="noreferrer">Download CV</a>
-            </div>
-          </div>
-
-          <aside class="hero-visual reveal" aria-label="Areas of work">
-            <p>Focus areas</p>
-            <ul>
-              <li>AI Research</li>
-              <li>Machine Learning</li>
-              <li>NLP</li>
-              <li>Dashboards</li>
-              <li>Healthcare AI</li>
-              <li>Remote Sensing</li>
-            </ul>
-          </aside>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Mohd Soad Bin Bashar — Data Science and AI graduate in Doha, Qatar. Healthcare AI, NLP research, remote sensing, analytics, and selected projects." />
+  <meta name="theme-color" content="#f6f8fb" />
+  <title>Mohd Soad Bin Bashar | Data Science & Applied AI</title>
+  <link rel="canonical" href="https://syambashar10.github.io/" />
+  <link rel="icon" type="image/jpeg" href="assets/images/mohd-soad-bin-bashar.jpg" />
+  <link rel="apple-touch-icon" href="assets/images/mohd-soad-bin-bashar.jpg" />
+  <meta property="og:title" content="Mohd Soad Bin Bashar | Data Science & Applied AI" />
+  <meta property="og:description" content="Healthcare AI, clinical NLP, remote sensing, and analytics. Explore my work and research in Doha, Qatar." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://syambashar10.github.io/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="src/styles/main.css" />
+  <script type="module" src="src/scripts/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <a class="brand" href="#home" aria-label="Mohd Soad Bin Bashar, home">
+      <span class="brand-photo"><img src="assets/images/mohd-soad-bin-bashar.jpg" alt="" width="44" height="44" /></span>
+      <span class="brand-type">
+        <strong><span>Mohd Soad</span> <span>Bin Bashar</span></strong>
+        <small>Data Science & Applied AI</small>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav" hidden>Index <span aria-hidden="true">+</span></button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary navigation"><a href="#home">Intro</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#achievements">Achievements</a><a href="#contact">Contact</a></nav>
+  </header>
+  <main id="main">
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+    <div class="hero-grid">
+      <figure class="portrait-block">
+        <img class="portrait" src="assets/images/mohd-soad-bin-bashar.jpg" alt="Mohd Soad Bin Bashar at his UDST graduation" width="200" height="200" fetchpriority="high" />
+        <figcaption>UDST · Class of 2026</figcaption>
+      </figure>
+      <div class="hero-copy">
+        <p class="eyebrow">Doha, Qatar · Data Science & Applied AI</p>
+        <h1 id="hero-title">Mohd Soad<br /><span>Bin Bashar</span></h1>
+        <p class="hero-headline">Data science, applied AI &amp; a curiosity for how things work.</p>
+        <p class="hero-text">I’m a Data Science and Artificial Intelligence graduate from UDST. My recent work includes hospital waiting-time prediction at Sehtana, clinical referral research at UDST, and disaster dataset workflows at QCRI.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">View projects <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="assets/documents/Mohd_Soad_Bin_Bashar_Data_Science.pdf" target="_blank" rel="noopener noreferrer">Download CV <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#contact">Contact me</a>
         </div>
-
-        <section class="signal-game reveal" aria-labelledby="signal-title">
-          <div class="game-copy">
-            <p class="eyebrow">Signal Sorter</p>
-            <h2 id="signal-title">Quick break: spot the useful signals.</h2>
-            <p>Click Data, Insight, and Signal. Avoid Noise, Bias, and Error.</p>
-          </div>
-
-          <div class="game-card">
-            <div class="game-topline">
-              <div><span>Score</span><strong id="signal-score">0</strong></div>
-              <div><span>Time</span><strong id="signal-time">30</strong></div>
-              <div><span>Status</span><strong id="signal-status">Ready</strong></div>
-            </div>
-
-            <div class="game-board" id="signal-board" aria-live="polite" aria-label="Signal Sorter game area">
-              <p class="game-placeholder">Press Start.</p>
-            </div>
-
-            <div class="game-actions">
-              <button class="button primary small" type="button" id="game-start">Start</button>
-              <button class="button secondary small" type="button" id="game-reset">Reset</button>
-            </div>
-          </div>
-        </section>
-      </section>
-
-      <section class="section" id="about">
-        <div class="section-heading reveal">
-          <p class="eyebrow">About</p>
-          <h2>Useful, interpretable AI grounded in real data.</h2>
+        <div class="social-links" aria-label="Social and contact links">
+          <a class="" href="https://github.com/syambashar10" target="_blank" rel="noopener noreferrer">GitHub<span aria-hidden="true"> ↗</span></a>
+          <a class="" href="https://www.linkedin.com/in/mohd-soad-bin-bashar-37a915302/" target="_blank" rel="noopener noreferrer">LinkedIn<span aria-hidden="true"> ↗</span></a>
+          <a href="mailto:basharsoad@gmail.com">Email</a>
+          <span>Open to work & research</span>
         </div>
+      </div>
+    </div>
+    <aside class="focus-strip" aria-label="Areas of work"><span>My focus</span><ul><li>Machine learning</li><li>NLP &amp; retrieval</li><li>Healthcare AI</li><li>Remote sensing</li><li>Analytics</li><li>Model evaluation</li></ul></aside>
+    <section class="signal-game" aria-labelledby="signal-title">
+      <div class="game-copy">
+        <p class="eyebrow">A little detour</p><h2 id="signal-title">Signal Sorter</h2>
+        <p>Pick <strong>Data, Insight, Signal.</strong><br />Skip Noise, Bias, and Error.</p>
+        <p class="game-hint" id="game-instructions">30 seconds. Click a word, or focus the board and use keys 1–6. A useful pick is +1; a wrong pick is −1.</p>
+      </div>
+      <div class="game-card">
+        <dl class="game-topline"><div><dt>Score</dt><dd id="signal-score">0</dd></div><div><dt>Time</dt><dd><span id="signal-time">30</span><small>s</small></dd></div><div><dt>Status</dt><dd id="signal-status">Ready</dd></div></dl>
+        <div class="game-board" id="signal-board" role="group" aria-label="Signal Sorter board" aria-describedby="game-instructions" tabindex="0"><p class="game-placeholder">Ready when you are.</p></div>
+        <div class="game-actions"><button class="button primary small" type="button" id="game-start" disabled>Start</button><button class="button secondary small" type="button" id="game-reset" disabled>Reset</button></div>
+        <p class="sr-only" id="game-announcement" role="status"></p>
+        <noscript><p class="game-hint">Enable JavaScript to play. The rest of the portfolio works without it.</p></noscript>
+      </div>
+    </section>
+  </section>
 
-        <div class="about-layout">
-          <article class="content-card reveal">
-            <p>
-              I’m a fresh Data Science and Artificial Intelligence graduate from UDST with hands-on experience across machine
-              learning, NLP, healthcare AI, remote sensing dataset work, dashboarding, and research-oriented experimentation.
-              My work usually sits between data preparation, model evaluation, explainability, and building tools that people
-              can actually use.
-            </p>
-          </article>
-
-          <article class="education-card reveal">
+    <section class="section" id="about">
+      <div class="section-heading"><p class="eyebrow">About</p><h2>A bit about me.</h2></div>
+      <div class="about-layout">
+        <div class="about-copy">
+          <p>I like working through the whole problem: understanding a dataset, trying an approach, checking where it fails, and building something another person can use. Most of my recent work has been in healthcare AI, NLP, and remote sensing.</p><p>Alongside research, I’ve worked in university facilities, travel services, and major sporting events. That experience shapes the questions I ask of a model or a dashboard: who will use it, what do they need to know, and what happens when something goes wrong?</p>
+        </div>
+        <article class="education-panel">
+          <div class="education-heading">
             <p class="eyebrow">Education</p>
-            <h3>University of Doha for Science and Technology</h3>
-            <p>B.A.Sc. in Data Science and Artificial Intelligence</p>
-            <dl>
-              <div><dt>GPA</dt><dd>3.54/4.0</dd></div>
-              <div><dt>Location</dt><dd>Doha, Qatar</dd></div>
-              <div><dt>Graduated</dt><dd>2026</dd></div>
-            </dl>
-          </article>
+            <img class="education-logo" src="assets/logos/udst.png" alt=""
+              width="160" height="94" loading="lazy" />
+          </div>
+          <h3>University of Doha for Science and Technology</h3>
+          <p class="education-degree">B.Sc. in Data Science and Artificial Intelligence</p>
+          <dl class="education-facts">
+            <div><dt>Graduated</dt><dd>May 2026</dd></div>
+            <div><dt>GPA</dt><dd>3.52 <span>/ 4.0</span></dd></div>
+            <div><dt>Based in</dt><dd>Doha, Qatar</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+    <section class="section" id="experience"><div class="section-heading"><p class="eyebrow">Experience</p><h2>The work so far.</h2><p class="section-intro">Research, engineering, and the people-facing work alongside it.</p></div>
+    <h3 class="experience-group-title">Research &amp; engineering</h3><div class="timeline">
+    <article class="timeline-card" id="experience-sehtana">
+      <div class="timeline-meta"><span>Apr 2026 — Present</span><span>Doha, Qatar</span></div>
+      <div class="experience-body">
+        <div class="company-heading">
+          <div class="company-logo "><span class="company-monogram" aria-hidden="true">S</span></div>
+          <div><p class="role-org">Sehtana</p><h3>AI Research &amp; Machine Learning Engineer</h3></div>
         </div>
-
-      </section>
-
-      <section class="section" id="experience">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Experience</p>
-          <h2>Research and applied technical work.</h2>
+        <p class="experience-summary">From evaluating healthcare AI ideas to implementing a hospital waiting-time prediction prototype.</p>
+        <details class="work-details"><summary>What I worked on</summary><ul><li>Assessed product value, data requirements, feasibility, and clinical-operational constraints before prioritizing waiting-time prediction.</li><li>Built dataset adapters, schema validation, cleaning, configurable features and targets, patient-grouped splits, training, tuning, and evaluation.</li><li>Evaluated LightGBM on 56,644 frozen test encounters and added reproducible model selection and SHAP analysis.</li><li>Prepared inference and retraining workflows with MLflow, FastAPI, Docker, automated tests, and configuration-driven data contracts.</li></ul></details>
+      </div>
+    </article>
+    <article class="timeline-card" id="experience-udst-research">
+      <div class="timeline-meta"><span>Apr 2025 — Present</span><span>Doha, Qatar</span></div>
+      <div class="experience-body">
+        <div class="company-heading">
+          <div class="company-logo "><img src="assets/logos/udst.png" alt="" width="116" height="78" loading="lazy" /></div>
+          <div><p class="role-org">University of Doha for Science and Technology</p><h3>AI &amp; NLP Research Assistant</h3></div>
         </div>
-
-        <div class="timeline">
-          <article class="timeline-card reveal">
-            <div class="timeline-meta">
-              <span>Apr 2025 - Present</span>
-            </div>
-            <h3>Machine Learning Researcher - Automating Referral Categorization Using LLMs</h3>
-            <p class="role-org">University of Doha for Science and Technology</p>
-            <ul>
-              <li>Developed an LLM-based workflow for medical referral classification.</li>
-              <li>Worked on specialty and triage categorization from clinical text.</li>
-              <li>Improved preprocessing, prompt design, evaluation, and error analysis.</li>
-              <li>Explored reliability, explainability, bias, and deployment considerations for healthcare AI.</li>
-            </ul>
-          </article>
-
-          <article class="timeline-card reveal">
-            <div class="timeline-meta">
-              <span>Apr 2026 - Present</span>
-            </div>
-            <h3>AI / Research Intern - Benchmarking and Review of Remote Sensing Disaster Datasets</h3>
-            <p class="role-org">Qatar Computing Research Institute / QCRI</p>
-            <ul>
-              <li>Reviewed disaster remote sensing datasets and benchmarking requirements.</li>
-              <li>Parsed JSON annotations, building polygons, bounding boxes, and damage labels.</li>
-              <li>Organized metadata and computed dataset-level statistics for benchmarking readiness.</li>
-            </ul>
-          </article>
-
-          <article class="timeline-card reveal">
-            <div class="timeline-meta">
-              <span>May 2025 - Oct 2025</span>
-            </div>
-            <h3>Artificial Intelligence Researcher - Text Watermarking for LLMs</h3>
-            <p class="role-org">Qatar Computing Research Institute / QCRI</p>
-            <ul>
-              <li>Contributed to research on generative text watermarking and detection.</li>
-              <li>Reviewed watermarking, paraphrasing, and adversarial attack papers.</li>
-              <li>Built Python scripts for experimentation, benchmarking, dataset processing, and model behavior analysis.</li>
-            </ul>
-          </article>
-
-          <article class="timeline-card reveal">
-            <div class="timeline-meta">
-              <span>Dec 2023 - Present</span>
-            </div>
-            <h3>Facilities Operations and Customer Service Admin</h3>
-            <p class="role-org">University of Doha for Science and Technology</p>
-            <ul>
-              <li>Supported facility operations and customer service for students, staff, and campus users.</li>
-              <li>Created Excel reports and dashboard-style summaries to track service activity, customer patterns, and operational issues.</li>
-              <li>Analyzed low-customer periods, recurring concerns, and service bottlenecks to identify improvement opportunities.</li>
-              <li>Helped translate operational data into practical recommendations for better customer experience and service planning.</li>
-            </ul>
-          </article>
-
-          <article class="timeline-card reveal">
-            <div class="timeline-meta">
-              <span>Aug 2023 - Jan 2024</span>
-            </div>
-            <h3>Student Teaching Assistant - Statistics</h3>
-            <p class="role-org">University of Doha for Science and Technology</p>
-            <ul>
-              <li>Supported students in probability, hypothesis testing, regression, and statistical inference.</li>
-              <li>Helped explain statistical concepts and strengthen students’ quantitative reasoning.</li>
-            </ul>
-          </article>
-
-          <article class="timeline-card reveal">
-            <div class="timeline-meta">
-              <span>Nov 2022 - Jan 2023</span>
-            </div>
-            <h3>Team Leader & Manager - Spectator Services</h3>
-            <p class="role-org">FIFA World Cup 2022</p>
-            <ul>
-              <li>Supervised teams during high-volume event operations.</li>
-              <li>Supported smooth spectator service delivery and on-ground coordination.</li>
-            </ul>
-          </article>
+        <p class="experience-summary">Clinical referral classification research using 331 de-identified encounters, classical ML, and six LLM prompting strategies.</p>
+        <details class="work-details"><summary>What I worked on</summary><ul><li>Expanded the routing taxonomy from 4 specialties covering 47.1% of cases to 17 canonical specialties covering 90.9%.</li><li>Turned an 8-column source into a 24-feature analytical dataset, extracted six vital signs, and resolved inconsistent labels in 36 records.</li><li>Compared Logistic Regression and XGBoost, including SMOTE experiments, using stratified five-fold cross-validation and an 80/20 holdout.</li><li>Added macro/weighted F1, confusion matrices, parsing-error analysis, structured-output validation, and a FastAPI endpoint.</li></ul></details>
+      </div>
+    </article>
+    <article class="timeline-card" id="experience-qcri-disaster">
+      <div class="timeline-meta"><span>May 2026 — Jul 2026</span><span>Doha, Qatar</span></div>
+      <div class="experience-body">
+        <div class="company-heading">
+          <div class="company-logo "><img src="assets/logos/qcri.png" alt="" width="116" height="78" loading="lazy" /></div>
+          <div><p class="role-org">Qatar Computing Research Institute</p><h3>Research Intern · Disaster Remote Sensing &amp; AI</h3></div>
         </div>
-      </section>
-
-      <section class="section" id="projects">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Projects</p>
-          <h2>Selected systems and analysis work.</h2>
+        <p class="experience-summary">Built inspection and label-standardization workflows for a 44-dataset catalog covering floods, wildfires, landslides, and building damage.</p>
+        <details class="work-details"><summary>What I worked on</summary><ul><li>Standardized six or more imagery and annotation formats through dataset-specific loaders and a shared internal schema.</li><li>Delivered five export workflows: COCO segmentation, YOLO detection, YOLO segmentation, GeoJSON, and raster masks.</li><li>Checked image/label pairing, dimensions, coordinate reference systems, class mappings, metadata consistency, and conversion quality.</li></ul></details>
+      </div>
+    </article>
+    <article class="timeline-card" id="experience-qcri-watermarking">
+      <div class="timeline-meta"><span>May 2025 — Oct 2025</span><span>Doha, Qatar</span></div>
+      <div class="experience-body">
+        <div class="company-heading">
+          <div class="company-logo "><img src="assets/logos/qcri.png" alt="" width="116" height="78" loading="lazy" /></div>
+          <div><p class="role-org">Qatar Computing Research Institute</p><h3>Research Intern · LLM Text Watermarking</h3></div>
         </div>
+        <p class="experience-summary">Evaluated SAFESEAL and related watermarking methods under paraphrasing, prompt variation, sampling changes, and text edits.</p>
+        <details class="work-details"><summary>What I worked on</summary><ul><li>Automated watermark generation, detection, attack evaluation, and result analysis with Python and GPU workflows.</li><li>Reviewed failure cases and documented findings in technical reports and research presentations.</li></ul></details>
+      </div>
+    </article></div><h3 class="experience-group-title">Operations, teaching &amp; events</h3><div class="timeline">
+    <article class="timeline-card" id="experience-udst-operations">
+      <div class="timeline-meta"><span>Dec 2023 — Aug 2026</span><span>Doha, Qatar</span></div>
+      <div class="experience-body">
+        <div class="company-heading">
+          <div class="company-logo "><img src="assets/logos/udst.png" alt="" width="116" height="78" loading="lazy" /></div>
+          <div><p class="role-org">University of Doha for Science and Technology</p><h3>Facilities Operations &amp; Customer Service Assistant</h3></div>
+        </div>
+        <p class="experience-summary">Supported campus facility users and 30+ events, while building Excel and Power BI reporting for bookings, revenue, and utilization.</p>
+        <details class="work-details"><summary>What I worked on</summary><ul><li>Handled customer inquiries, reservations, payment questions, equipment requests, facility access, and complaint resolution.</li><li>Contributed to approximately 16% revenue growth from 2023 to 2026 through service promotion, follow-ups, and repeat-booking support.</li><li>Used booking, cancellation, and facility-use trends to inform promotions, scheduling, and customer retention.</li><li>Coordinated venue readiness, organizer requirements, equipment availability, and post-event checks.</li></ul></details>
+      </div>
+    </article>
+    <article class="timeline-card" id="experience-wec">
+      <div class="timeline-meta"><span>Feb 2025 — Mar 2025</span><span>Doha, Qatar</span></div>
+      <div class="experience-body">
+        <div class="company-heading">
+          <div class="company-logo "><span class="company-monogram" aria-hidden="true">WEC</span></div>
+          <div><p class="role-org">FIA World Endurance Championship</p><h3>Track / Pit Marshal</h3></div>
+        </div>
+        <p class="experience-summary">Relayed track and pit incidents between race control, officials, safety personnel, and emergency teams during live racing.</p>
 
-        <div class="project-grid">
-          <article class="project-card featured-project reveal">
+      </div>
+    </article>
+    <article class="timeline-card" id="experience-teaching">
+      <div class="timeline-meta"><span>Aug 2023 — Jan 2024</span><span>Doha, Qatar</span></div>
+      <div class="experience-body">
+        <div class="company-heading">
+          <div class="company-logo "><img src="assets/logos/udst.png" alt="" width="116" height="78" loading="lazy" /></div>
+          <div><p class="role-org">University of Doha for Science and Technology</p><h3>Student Teaching Assistant · Statistics</h3></div>
+        </div>
+        <p class="experience-summary">Tutored probability, hypothesis testing, regression, and statistical inference, with feedback on assignments and quantitative reasoning.</p>
+
+      </div>
+    </article>
+    <article class="timeline-card" id="experience-fifa">
+      <div class="timeline-meta"><span>Nov 2022 — Jan 2023</span><span>Corniche D, Doha</span></div>
+      <div class="experience-body">
+        <div class="company-heading">
+          <div class="company-logo company-logo-tall"><img src="assets/logos/fifa-world-cup-2022.png" alt="" width="116" height="78" loading="lazy" /></div>
+          <div><p class="role-org">FIFA World Cup Qatar 2022</p><h3>Team Leader · Spectator Services</h3></div>
+        </div>
+        <p class="experience-summary">Led a 15-member spectator-services team during high-volume event operations.</p>
+        <details class="work-details"><summary>What I worked on</summary><ul><li>Assigned coverage areas, delivered briefings, monitored service delivery, and escalated operational issues.</li><li>Supported navigation, queues, accessibility, and crowd flow in coordination with security, transport, hospitality, and venue teams.</li></ul></details>
+      </div>
+    </article>
+    <article class="timeline-card" id="experience-world-traveller">
+      <div class="timeline-meta"><span>Jan 2022 — Sep 2022</span><span>Dhaka, Bangladesh</span></div>
+      <div class="experience-body">
+        <div class="company-heading">
+          <div class="company-logo "><span class="company-monogram" aria-hidden="true">WT</span></div>
+          <div><p class="role-org">World Traveller Ltd</p><h3>Customer Relationship &amp; Sales Executive</h3></div>
+        </div>
+        <p class="experience-summary">Managed travel-service inquiries, quotations, booking support, payments, and after-sales follow-up.</p>
+        <details class="work-details"><summary>What I worked on</summary><ul><li>Re-engaged past customers and followed up with new leads by phone, email, and WhatsApp.</li><li>Handled booking changes and special requests while maintaining customer, payment, and sales records in Excel.</li></ul></details>
+      </div>
+    </article></div>
+  </section>
+    <section class="section" id="projects"><div class="project-section-heading"><div><p class="eyebrow">Selected work / 10 projects</p><h2>Behind the <em>build.</em></h2></div><p>What the problem was.<br />What I made. What I learned to check.<br /><span>Open a project to take a closer look.</span></p></div>
+    <div class="project-index">
+    <article class="project-entry" id="project-icu">
+      <details class="project-case" open>
+        <summary class="project-summary">
+          <span class="project-number">01</span>
+          <div>
             <p class="project-category">Healthcare AI</p>
-            <h3>Interpretable Multi-Agent ICU Decision Support System</h3>
-            <p>Built a healthcare AI prototype for early sepsis risk prediction and clinician-facing decision support. The system combined machine learning, explainability, retrieval-augmented generation, safety validation, and dashboard presentation.</p>
-            <ul>
-              <li>Built an hourly ICU risk prediction pipeline using MIMIC-IV data.</li>
-              <li>Used XGBoost for sepsis risk prediction and SHAP for patient-specific explanations.</li>
-              <li>Designed an agentic workflow for explanation, evidence retrieval, and recommendation support.</li>
-              <li>Added guardrail validation to keep outputs safe, cautious, and decision-support focused.</li>
-              <li>Presented risk scores, key drivers, and validated outputs in a dashboard.</li>
-            </ul>
-            <p class="tech-line">XGBoost · SHAP · LangGraph · RAG · LLMs · Healthcare AI · Dashboarding</p>
-            <div class="card-actions">
-              <a href="./assets/sepsis-prediction-poster.jpg" target="_blank" rel="noreferrer">View Poster</a>
-              <!-- TODO: Add GitHub link when the repository is public. -->
-            </div>
-          </article>
+            <h3>Interpretable Multi-Agent ICU Decision Support</h3>
+            <p class="project-deck">A risk score is only the beginning. What makes it useful?</p>
+          </div>
+          <span class="case-toggle" aria-hidden="true">+</span>
+        </summary>
+        <div class="case-body has-diagram">
+          <div class="case-story">
+            <p>This capstone brings six-hour-ahead sepsis prediction together with explanations and retrieved evidence. XGBoost estimates risk; SHAP explains feature contributions; LangGraph coordinates the decision-support workflow.</p>
+            <p>The XGBoost evaluation reached 0.7944 ROC-AUC. DeepEval and guardrail checks cover the generated outputs. It is a research prototype, not a clinically validated system.</p>
+            <dl class="case-tools">
+              <dt>Built with</dt>
+              <dd>XGBoost / SHAP / LangGraph / RAG / MIMIC-IV</dd>
+            </dl>
+            <div class="case-links"><a class="" href="https://github.com/Clinical-Decision-Support/icu-decision-multi-agent" target="_blank" rel="noopener noreferrer">GitHub<span aria-hidden="true"> ↗</span></a><a class="" href="assets/sepsis-prediction-poster.jpg">Research poster<span aria-hidden="true"> ↗</span></a></div>
+            <details class="technical-notes">
+              <summary>Technical notes</summary>
+              <ul><li>Built on MIMIC-IV with XGBoost, SHAP, LangGraph orchestration, and RAG.</li><li>Added DeepEval-based assessment and guardrail validation for decision-support outputs.</li></ul>
+            </details>
+            <figure class="project-artifact">
+    <a href="assets/sepsis-prediction-poster.jpg" target="_blank" rel="noopener noreferrer" aria-label="Open full-size team research poster">
+      <img src="assets/sepsis-prediction-poster.jpg" alt="Research poster for the interpretable multi-agent ICU decision support capstone" width="1973" height="2500" loading="lazy" />
+    </a>
+    <figcaption>
+      <span class="artifact-label">From the project archive</span>
+      <strong>Our team’s research poster.</strong>
+      <span>UDST symposium · May 2026</span>
+      <small>Original poster; figures reflect that version of the work.</small>
+      <a class="text-link" href="assets/sepsis-prediction-poster.jpg" target="_blank" rel="noopener noreferrer">View full-size <span aria-hidden="true">↗</span></a>
+    </figcaption>
+  </figure>
+          </div>
+          <figure class="project-diagram clinical-diagram" aria-label="ICU prototype workflow: patient features, XGBoost risk estimate, SHAP explanations, retrieved evidence, and guardrail checks">
+    <figcaption><span>01 / System sketch</span><span>Research prototype</span></figcaption>
+    <div class="diagram-input">Patient features <span>from MIMIC-IV</span></div>
+    <span class="diagram-arrow" aria-hidden="true">↓</span>
+    <div class="model-node"><span>XGBoost</span><strong>Risk estimate</strong><small>Six-hour prediction horizon</small></div>
+    <div class="diagram-branches"><span>SHAP<br /><b>Why this score?</b></span><span>RAG<br /><b>What evidence?</b></span></div>
+    <div class="diagram-check">Guardrail checks <span>→</span> Decision support</div>
+    <p class="diagram-note">A score, its explanation, and the evidence behind it.</p>
+  </figure>
+        </div>
+      </details>
+    </article>
+    <article class="project-entry" id="project-waiting-time">
+      <details class="project-case" >
+        <summary class="project-summary">
+          <span class="project-number">02</span>
+          <div>
+            <p class="project-category">Healthcare AI</p>
+            <h3>Hospital Waiting-Time Prediction</h3>
+            <p class="project-deck">Before predicting a wait, get the data contract right.</p>
+          </div>
+          <span class="case-toggle" aria-hidden="true">+</span>
+        </summary>
+        <div class="case-body has-diagram">
+          <div class="case-story">
+            <p>At Sehtana, I developed the path from dataset adapters and schema validation to a LightGBM waiting-time model. Patient-grouped splitting, configuration-driven features, and a frozen test set keep the evaluation reproducible.</p>
+            <p>Evaluated on 56,644 frozen test encounters, with SHAP analysis, MLflow tracking, and FastAPI inference. The emphasis is a repeatable prototype workflow, not a promise about live hospital waiting times.</p>
+            <dl class="case-tools">
+              <dt>Built with</dt>
+              <dd>LightGBM / MLflow / FastAPI / Docker / SHAP</dd>
+            </dl>
+            <p class="case-note">From my work at Sehtana.</p>
+            <details class="technical-notes">
+              <summary>Technical notes</summary>
+              <ul><li>Configurable dataset adapters, schema mapping, feature engineering, targets, and tuning.</li><li>SHAP analysis, MLflow tracking, FastAPI serving, Docker, and automated tests.</li></ul>
+            </details>
 
-          <article class="project-card reveal">
+          </div>
+          <figure class="project-diagram waiting-diagram" aria-label="Waiting-time prototype stages: data contract, patient-grouped split, LightGBM evaluation on 56,644 frozen test encounters, tracked runs and API inference">
+    <figcaption><span>02 / Evaluation notes</span><span>Sehtana</span></figcaption>
+    <ol class="pipeline-notes"><li><span>01</span><div><strong>Data contract</strong><small>Adapters · schema · validation</small></div></li><li><span>02</span><div><strong>Patient-grouped split</strong><small>Keep the evaluation reproducible</small></div></li><li><span>03</span><div><strong>LightGBM evaluation</strong><small>56,644 frozen test encounters</small></div></li><li><span>04</span><div><strong>Tracked runs → API</strong><small>MLflow · SHAP · FastAPI</small></div></li></ol>
+    <p class="diagram-note">The evaluation path matters as much as the model.</p>
+  </figure>
+        </div>
+      </details>
+    </article>
+    <article class="project-entry" id="project-referral">
+      <details class="project-case" >
+        <summary class="project-summary">
+          <span class="project-number">03</span>
+          <div>
             <p class="project-category">Clinical NLP</p>
-            <h3>Automating Referral Categorization Using LLMs</h3>
-            <p>Built an LLM-based workflow for classifying medical referrals by specialty and triage category from clinical text, with focus on preprocessing, prompt design, structured outputs, evaluation, and error analysis.</p>
-            <ul>
-              <li>Designed prompts and structured output parsing for clinical referral text.</li>
-              <li>Improved preprocessing and evaluation methodology.</li>
-              <li>Performed error analysis for classification consistency.</li>
-              <li>Considered reliability, bias, and explainability in healthcare AI.</li>
-            </ul>
-            <p class="tech-line">LLMs · NLP · Clinical Text · Prompting · Evaluation · Python</p>
-            <!-- TODO: Add project links when available. -->
-          </article>
+            <h3>Medical Referral Categorization</h3>
+            <p class="project-deck">The labels needed work before the models did.</p>
+          </div>
+          <span class="case-toggle" aria-hidden="true">+</span>
+        </summary>
+        <div class="case-body ">
+          <div class="case-story">
+            <p>The original four-specialty taxonomy covered 47.1% of 331 encounters. At UDST, I expanded it to 17 canonical specialties, resolved inconsistent labels, and compared classical ML with six LLM prompting strategies.</p>
+            <p>The revised taxonomy covers 90.9% of encounters. Evaluation includes macro and weighted F1, confusion matrices, parsing failures, and structured-output checks.</p>
+            <dl class="case-tools">
+              <dt>Built with</dt>
+              <dd>Python / NLP / LLMs / XGBoost / Evaluation</dd>
+            </dl>
+            <p class="case-note">Project work described in my résumé and portfolio.</p>
+            <details class="technical-notes">
+              <summary>Technical notes</summary>
+              <ul><li>Expanded taxonomy coverage from 47.1% to 90.9% and resolved inconsistent labels.</li><li>Compared six prompting strategies with structured-output validation, F1 reporting, and error analysis.</li></ul>
+            </details>
 
-          <article class="project-card reveal">
-            <p class="project-category">Remote Sensing</p>
-            <h3>Remote Sensing Dataset Benchmarking and Review</h3>
-            <p>Working on reviewing and preparing disaster remote sensing datasets for benchmarking by parsing JSON annotations, inspecting satellite imagery, converting polygons and bounding boxes, organizing metadata, and computing dataset-level statistics.</p>
-            <ul>
-              <li>Inspected satellite imagery and annotation structures.</li>
-              <li>Parsed building polygons and damage labels.</li>
-              <li>Converted annotations into analysis-friendly formats.</li>
-              <li>Generated class distributions and image-level statistics.</li>
-            </ul>
-            <p class="tech-line">Remote Sensing · xView2 · xBD · JSON · Polygons · Data Engineering</p>
-            <!-- TODO: Add project links when available. -->
-          </article>
+          </div>
 
-          <article class="project-card reveal">
-            <p class="project-category">NLP Safety</p>
-            <h3>Data-Driven Safety System for Construction Sites</h3>
-            <p>Developed an NLP-based safety recommendation system for construction environments using Sentence Transformers, MPNet embeddings, and XGBoost.</p>
-            <ul>
-              <li>Built a text cleaning, embedding, classification, and ranking pipeline.</li>
-              <li>Achieved 83% classification accuracy.</li>
-              <li>Reached MRR 0.92 and MAP 0.89 for ranking performance.</li>
-              <li>Generated evidence-based safety recommendations for proactive risk identification.</li>
-            </ul>
-            <p class="tech-line">NLP · XGBoost · Sentence Transformers · MPNet · Ranking</p>
-            <!-- TODO: Add project links when available. -->
-          </article>
+        </div>
+      </details>
+    </article>
+    <article class="project-entry" id="project-disasterbench">
+      <details class="project-case" >
+        <summary class="project-summary">
+          <span class="project-number">04</span>
+          <div>
+            <p class="project-category">Remote sensing</p>
+            <h3>DisasterBench &amp; Annotation Toolkit</h3>
+            <p class="project-deck">Same disaster. Different datasets. Incompatible labels.</p>
+          </div>
+          <span class="case-toggle" aria-hidden="true">+</span>
+        </summary>
+        <div class="case-body has-diagram">
+          <div class="case-story">
+            <p>Disaster imagery arrives with different file formats, coordinate systems, and class definitions. I built dataset-specific loaders around a common schema, then added checks before anything is exported.</p>
+            <p>Five export workflows cover COCO segmentation, YOLO detection, YOLO segmentation, GeoJSON, and raster masks. The public framework includes STURM-Flood and xBD/xView2 workflows.</p>
+            <dl class="case-tools">
+              <dt>Built with</dt>
+              <dd>Python / Rasterio / GeoPandas / Shapely</dd>
+            </dl>
+            <div class="case-links"><a class="" href="https://github.com/syambashar10/disaster-remote-sensing-benchmarking" target="_blank" rel="noopener noreferrer">Framework<span aria-hidden="true"> ↗</span></a><a class="" href="https://github.com/syambashar10/disaster-dataset-annotation-toolkit" target="_blank" rel="noopener noreferrer">Annotation toolkit<span aria-hidden="true"> ↗</span></a></div>
+            <details class="technical-notes">
+              <summary>Technical notes</summary>
+              <ul><li>Supports STURM-Flood and xBD/xView2 workflows in the public framework.</li><li>Checks image-label pairing, dimensions, CRS, class mappings, and conversion quality.</li></ul>
+            </details>
 
-          <article class="project-card reveal">
+          </div>
+          <figure class="project-diagram dataset-diagram" aria-label="Dataset loaders standardize imagery and annotations through a common schema, validate them, then export COCO, YOLO, GeoJSON, or raster masks">
+    <figcaption><span>04 / Format translation</span><span>DisasterBench</span></figcaption>
+    <div class="dataset-sources"><span>Flood imagery</span><span>Building damage</span><span>Other datasets</span></div>
+    <span class="diagram-arrow" aria-hidden="true">↓</span><div class="schema-node">Dataset-specific loaders<br /><strong>One shared schema</strong></div>
+    <p class="schema-check">Pairing / dimensions / CRS / classes</p>
+    <div class="dataset-exports">COCO · YOLO · GeoJSON · Masks</div>
+    <p class="diagram-note">Normalize the structure. Keep the source context.</p>
+  </figure>
+        </div>
+      </details>
+    </article>
+    <article class="project-entry" id="project-smarthire">
+      <details class="project-case" >
+        <summary class="project-summary">
+          <span class="project-number">05</span>
+          <div>
             <p class="project-category">Recruitment AI</p>
             <h3>SmartHire AI</h3>
-            <p>Built a local AI-assisted CV screening and ranking workflow for recruiter decision support.</p>
-            <ul>
-              <li>Combined TF-IDF similarity, semantic retrieval, and local LLM extraction.</li>
-              <li>Generated candidate summaries, missing skills, interview questions, and recruiter-facing explanations.</li>
-              <li>Supported privacy-preserving local inference with Ollama.</li>
-              <li>Exported ranked candidate outputs for downstream review.</li>
-            </ul>
-            <p class="tech-line">Streamlit · Ollama · Gemma · TF-IDF · Scikit-learn · Pandas</p>
-            <div class="card-actions">
-              <a href="./assets/SmartHire_AI_Final_Document.pdf" target="_blank" rel="noreferrer">View Document</a>
-              <!-- TODO: Add GitHub link when the repository is public. -->
-            </div>
-          </article>
+            <p class="project-deck">Make the evidence easier to find. Leave the decision to a person.</p>
+          </div>
+          <span class="case-toggle" aria-hidden="true">+</span>
+        </summary>
+        <div class="case-body ">
+          <div class="case-story">
+            <p>SmartHire combines section-aware CV parsing, lexical matching, semantic retrieval, and local Ollama models. A reviewer can inspect candidate evidence, ask grounded questions, and prepare interview questions.</p>
+            <p>Three document formats, an inspectable 100-point heuristic score, and CSV exports that exclude raw CV text. Tests, CI, and Docker support running it beyond a notebook.</p>
+            <dl class="case-tools">
+              <dt>Built with</dt>
+              <dd>Streamlit / Ollama / TF-IDF / Embeddings</dd>
+            </dl>
+            <div class="case-links"><a class="" href="https://github.com/syambashar10/SmartHire-AI" target="_blank" rel="noopener noreferrer">GitHub<span aria-hidden="true"> ↗</span></a><a class="" href="assets/SmartHire_AI_Final_Document.pdf">Project document<span aria-hidden="true"> ↗</span></a></div>
+            <details class="technical-notes">
+              <summary>Technical notes</summary>
+              <ul><li>Section-aware chunking, grounded recruiter Q&amp;A, candidate summaries, and interview questions.</li><li>Includes automated tests, CI, Docker, and CSV export without raw CV text.</li></ul>
+            </details>
 
-          <article class="project-card reveal">
-            <p class="project-category">Business Analytics</p>
-            <h3>SQL Sales & Customer Insights Dashboard</h3>
-            <p>Built an SQL-driven analytics workflow for sales and customer reporting, turning transactional data into business metrics and Power BI dashboard views.</p>
-            <ul>
-              <li>Cleaned, joined, and aggregated sales, customer, product, and transaction data.</li>
-              <li>Used filters, grouping, joins, calculated fields, and window functions.</li>
-              <li>Tracked revenue trends, category performance, customer behavior, and KPIs.</li>
-              <li>Designed dashboard views for non-technical users.</li>
-            </ul>
-            <p class="tech-line">SQL · Excel · Power BI · Data Cleaning · Window Functions · KPI Design</p>
-            <!-- TODO: Add project links when available. -->
-          </article>
+          </div>
 
-          <article class="project-card reveal">
-            <p class="project-category">Data Analysis</p>
-            <h3>Impact of Music on Mental Health</h3>
-            <p>Analyzed a Kaggle dataset on music listening and self-reported mental-health scores using Python, regression, and Power BI.</p>
-            <ul>
-              <li>Cleaned 736 rows and 33 features before analysis.</li>
-              <li>Compared genre, listening hours, age, and mental-health indicators.</li>
-              <li>Built an OLS regression model on 697 complete observations.</li>
-              <li>Found significant associations for depression, insomnia, and OCD in the regression setting.</li>
-            </ul>
-            <p class="tech-line">Python · Pandas · Seaborn · ANOVA · OLS Regression · Power BI</p>
-            <div class="card-actions">
-              <a href="./assets/music-mental-health-presentation.pptx">Presentation</a>
-              <a href="./assets/music-mental-health-analysis.ipynb">Notebook</a>
-            </div>
-          </article>
-
-          <article class="project-card reveal">
-            <p class="project-category">Localization</p>
-            <h3>Indoor Localization Using Wi-Fi Fingerprinting</h3>
-            <p>Built an indoor positioning pipeline using WLAN fingerprinting on the UJIIndoorLoc dataset.</p>
-            <ul>
-              <li>Used 19,937 location instances with 520 Wi-Fi RSSI features.</li>
-              <li>Replaced missing RSSI values, scaled features, and applied PCA with 95% variance retained.</li>
-              <li>Tuned SVM reached 100% building accuracy and 92% floor accuracy.</li>
-              <li>Tuned CNN regression improved coordinate prediction for latitude and longitude.</li>
-            </ul>
-            <p class="tech-line">UJIIndoorLoc · RSSI · SVM · CNN · MLPRegressor · PCA · MinMaxScaler</p>
-            <div class="card-actions">
-              <a href="./assets/indoor-localization-presentation.pptx">Presentation</a>
-              <!-- TODO: Add GitHub link when the repository is public. -->
-            </div>
-          </article>
         </div>
-      </section>
-
-      <section class="section" id="skills">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Skills</p>
-          <h2>Tools and methods I use.</h2>
-        </div>
-
-        <div class="skills-list reveal">
-          <article>
-            <h3>Languages</h3>
-            <p>Python · SQL · Java</p>
-          </article>
-          <article>
-            <h3>Machine Learning</h3>
-            <p>scikit-learn · PyTorch · TensorFlow · XGBoost · Classification · Regression · Model Evaluation</p>
-          </article>
-          <article>
-            <h3>AI / NLP</h3>
-            <p>LLMs · RAG · Prompt Engineering · Sentence Transformers · TF-IDF · Structured Output Parsing · Error Analysis</p>
-          </article>
-          <article>
-            <h3>Analytics</h3>
-            <p>Power BI · Excel · EDA · Dashboarding · Data Visualization · Data Storytelling</p>
-          </article>
-          <article>
-            <h3>Data / Research</h3>
-            <p>Pandas · NumPy · Matplotlib · Seaborn · Jupyter Notebook · Google Colab · Git · VS Code</p>
-          </article>
-          <article>
-            <h3>Specialized Areas</h3>
-            <p>Healthcare AI · Explainability · SHAP · Remote Sensing Datasets · Annotation Parsing · Benchmarking</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section" id="achievements">
-        <div class="section-heading reveal">
-          <p class="eyebrow">Beyond Projects</p>
-          <h2>Activities, certifications, and leadership.</h2>
-        </div>
-
-        <div class="achievement-grid">
-          <article class="content-card reveal">
-            <h3>Hackathons & competitions</h3>
-            <p>Participated in Microsoft Datathon, Carnegie Mellon Reboot the Earth, Salesforce Hackathon, and QIC Hackathon.</p>
-          </article>
-          <article class="content-card reveal">
-            <h3>Certifications</h3>
-            <p>Palo Alto Networks Cybersecurity Foundations, CITI Biomedical Responsible Conduct of Research, and CITI Data or Specimens Only Research.</p>
-          </article>
-          <article class="content-card reveal">
-            <h3>Leadership & operations</h3>
-            <p>Built coordination and service experience through FIFA World Cup spectator services and university operations work.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="section contact-section" id="contact">
-        <div class="contact-card reveal">
+      </details>
+    </article>
+    <article class="project-entry" id="project-hybridrag">
+      <details class="project-case" >
+        <summary class="project-summary">
+          <span class="project-number">06</span>
           <div>
-            <p class="eyebrow">Contact</p>
-            <h2>Let’s connect.</h2>
-            <p>
-              I’m open to full-time roles, internships, research opportunities, collaborations, and projects in machine learning,
-              NLP, analytics, healthcare AI, remote sensing, and applied AI systems.
-            </p>
+            <p class="project-category">NLP &amp; retrieval</p>
+            <h3>HybridRAG Complaint Intelligence</h3>
+            <p class="project-deck">Find the complaint that a keyword alone would miss.</p>
+          </div>
+          <span class="case-toggle" aria-hidden="true">+</span>
+        </summary>
+        <div class="case-body ">
+          <div class="case-story">
+            <p>This CFPB complaint project separates data inspection, cleaning, keyword search, sentence embeddings, and FAISS indexing. The indexes are saved, so they can be reused rather than rebuilt for every search.</p>
+            <p>TF-IDF and semantic search paths are implemented. Hybrid fusion and LLM-generated answers remain future work in the repository.</p>
+            <dl class="case-tools">
+              <dt>Built with</dt>
+              <dd>Python / FAISS / Sentence Transformers / Pandas</dd>
+            </dl>
+            <div class="case-links"><a class="" href="https://github.com/syambashar10/hybridrag-complaint-intelligence" target="_blank" rel="noopener noreferrer">GitHub<span aria-hidden="true"> ↗</span></a></div>
+            <details class="technical-notes">
+              <summary>Technical notes</summary>
+              <ul><li>Implemented TF-IDF and semantic search paths.</li><li>Hybrid fusion and LLM-generated responses remain future work in the repository.</li></ul>
+            </details>
+
           </div>
 
-          <div class="contact-details" aria-label="Contact details">
-            <a href="mailto:basharsoad@gmail.com">basharsoad@gmail.com</a>
-            <span>Doha, Qatar</span>
-            <a href="https://www.linkedin.com/in/mohd-soad-bin-bashar-37a915302/" target="_blank" rel="noreferrer">LinkedIn</a>
-            <a href="https://github.com/syambashar10" target="_blank" rel="noreferrer">GitHub</a>
-            <a class="button primary" href="mailto:basharsoad@gmail.com">Email Me</a>
-          </div>
         </div>
-      </section>
-    </main>
+      </details>
+    </article>
+    <article class="project-entry" id="project-construction">
+      <details class="project-case" >
+        <summary class="project-summary">
+          <span class="project-number">07</span>
+          <div>
+            <p class="project-category">NLP safety</p>
+            <h3>Construction Safety Recommendations</h3>
+            <p class="project-deck">Connect a work description with relevant safety evidence.</p>
+          </div>
+          <span class="case-toggle" aria-hidden="true">+</span>
+        </summary>
+        <div class="case-body ">
+          <div class="case-story">
+            <p>An NLP pipeline cleans construction descriptions, creates MPNet embeddings, classifies them with XGBoost, and ranks supporting safety recommendations.</p>
+            <p>Project evaluation: 83% classification accuracy, MRR 0.92, and MAP 0.89. These measure classification and retrieval—not changes in workplace accident rates.</p>
+            <dl class="case-tools">
+              <dt>Built with</dt>
+              <dd>XGBoost / MPNet / Sentence Transformers</dd>
+            </dl>
+            <p class="case-note">Project work described in my résumé and portfolio.</p>
+            <details class="technical-notes">
+              <summary>Technical notes</summary>
+              <ul><li>Text cleaning, MPNet embeddings, XGBoost classification, and evidence ranking.</li><li>Results are project evaluation metrics, not measured workplace safety outcomes.</li></ul>
+            </details>
 
-    <footer class="site-footer">
-      <p>© <span id="year"></span> Mohd Soad Bin Bashar</p>
-      <a href="#home">Back to top</a>
-    </footer>
+          </div>
 
-    <script src="./script.js"></script>
-  </body>
+        </div>
+      </details>
+    </article>
+    <article class="project-entry" id="project-sales">
+      <details class="project-case" >
+        <summary class="project-summary">
+          <span class="project-number">08</span>
+          <div>
+            <p class="project-category">Business analytics</p>
+            <h3>SQL Sales &amp; Customer Insights</h3>
+            <p class="project-deck">Turn transaction records into questions a business can answer.</p>
+          </div>
+          <span class="case-toggle" aria-hidden="true">+</span>
+        </summary>
+        <div class="case-body ">
+          <div class="case-story">
+            <p>I joined sales, customer, product, and transaction records, then used SQL aggregations and window functions to define revenue, product, and customer KPIs.</p>
+            <p>The reporting workflow connects SQL analysis with Excel and Power BI views for non-technical users.</p>
+            <dl class="case-tools">
+              <dt>Built with</dt>
+              <dd>SQL / Excel / Power BI / KPI reporting</dd>
+            </dl>
+            <p class="case-note">Project work described in my résumé and portfolio.</p>
+            <details class="technical-notes">
+              <summary>Technical notes</summary>
+              <ul><li>Cleaned and joined sales, customer, product, and transaction records.</li><li>Used aggregations and window functions to define KPIs and dashboard views for non-technical users.</li></ul>
+            </details>
+
+          </div>
+
+        </div>
+      </details>
+    </article>
+    <article class="project-entry" id="project-music">
+      <details class="project-case" >
+        <summary class="project-summary">
+          <span class="project-number">09</span>
+          <div>
+            <p class="project-category">Data analysis</p>
+            <h3>Music &amp; Mental Health</h3>
+            <p class="project-deck">What does listening data say—and what can’t it tell us?</p>
+          </div>
+          <span class="case-toggle" aria-hidden="true">+</span>
+        </summary>
+        <div class="case-body ">
+          <div class="case-story">
+            <p>An exploratory study of music habits and self-reported mental-health scores. I used regression, ANOVA, and visualization to examine listening hours, genre, age, and reported indicators.</p>
+            <p>736 records, with 697 complete observations used for regression. The findings describe associations; they do not establish that music causes an outcome.</p>
+            <dl class="case-tools">
+              <dt>Built with</dt>
+              <dd>Python / Pandas / OLS / Power BI</dd>
+            </dl>
+            <div class="case-links"><a class="" href="assets/music-mental-health-presentation.pptx">Presentation<span aria-hidden="true"> ↗</span></a><a class="" href="assets/music-mental-health-analysis.ipynb">Notebook<span aria-hidden="true"> ↗</span></a></div>
+            <details class="technical-notes">
+              <summary>Technical notes</summary>
+              <ul><li>Compared genre, listening hours, age, and self-reported indicators.</li><li>Used OLS, ANOVA, and Power BI; observed associations do not establish causation.</li></ul>
+            </details>
+
+          </div>
+
+        </div>
+      </details>
+    </article>
+    <article class="project-entry" id="project-localization">
+      <details class="project-case" >
+        <summary class="project-summary">
+          <span class="project-number">10</span>
+          <div>
+            <p class="project-category">Machine learning</p>
+            <h3>Indoor Localization with Wi-Fi</h3>
+            <p class="project-deck">Can a Wi-Fi fingerprint tell you where you are indoors?</p>
+          </div>
+          <span class="case-toggle" aria-hidden="true">+</span>
+        </summary>
+        <div class="case-body ">
+          <div class="case-story">
+            <p>A UJIIndoorLoc project using 19,937 observations and 520 RSSI features. The workflow handles missing readings, scales features, and compares PCA, SVM, and CNN approaches.</p>
+            <p>PCA retained 95% of variance. The original project reports 100% building accuracy and 92% floor accuracy for the tuned SVM.</p>
+            <dl class="case-tools">
+              <dt>Built with</dt>
+              <dd>PCA / SVM / CNN / UJIIndoorLoc</dd>
+            </dl>
+            <div class="case-links"><a class="" href="assets/indoor-localization-presentation.pptx">Presentation<span aria-hidden="true"> ↗</span></a></div>
+            <details class="technical-notes">
+              <summary>Technical notes</summary>
+              <ul><li>Retained 95% of variance with PCA after scaling and missing-value handling.</li><li>The original project reports 100% building accuracy and 92% floor accuracy for the tuned SVM.</li></ul>
+            </details>
+
+          </div>
+
+        </div>
+      </details>
+    </article></div>
+  </section>
+
+    <section class="section" id="skills">
+      <div class="section-heading">
+        <p class="eyebrow">Skills, in context</p>
+        <h2>What are you trying<br />to <em>build?</em></h2>
+        <p class="section-intro">Choose a starting point. See the approach, the tools, and where I’ve used them.</p>
+      </div>
+      <div class="workbench" data-workbench>
+        <div class="workbench-tabs" role="tablist" aria-label="Choose a project starting point" hidden>
+
+    <button type="button" role="tab" id="tab-data"
+      aria-controls="route-data" aria-selected="true"
+      tabindex="0">
+      <span>01</span>
+      A messy dataset
+      <span class="route-arrow" aria-hidden="true">↗</span>
+    </button>
+    <button type="button" role="tab" id="tab-prediction"
+      aria-controls="route-prediction" aria-selected="false"
+      tabindex="-1">
+      <span>02</span>
+      A prediction
+      <span class="route-arrow" aria-hidden="true">↗</span>
+    </button>
+    <button type="button" role="tab" id="tab-retrieval"
+      aria-controls="route-retrieval" aria-selected="false"
+      tabindex="-1">
+      <span>03</span>
+      A search tool
+      <span class="route-arrow" aria-hidden="true">↗</span>
+    </button>
+    <button type="button" role="tab" id="tab-delivery"
+      aria-controls="route-delivery" aria-selected="false"
+      tabindex="-1">
+      <span>04</span>
+      Something people can use
+      <span class="route-arrow" aria-hidden="true">↗</span>
+    </button>
+        </div>
+        <div class="workbench-panels">
+    <article class="workbench-panel" id="route-data" data-route="data">
+      <div class="route-introduction">
+        <p class="route-label">01 / A messy dataset</p>
+        <h3>Make the data worth trusting.</h3>
+        <p>A model cannot repair a mismatched label or a broken coordinate system. These are the checks I have worked on before training begins.</p>
+      </div>
+      <ol class="route-steps">
+    <li>
+      <span class="step-number">01</span>
+      <div>
+        <h4>Inspect</h4>
+        <p>Understand formats, missing values, class definitions, and image–label pairing.</p>
+        <small>Python / Pandas / SQL</small>
+      </div>
+    </li>
+    <li>
+      <span class="step-number">02</span>
+      <div>
+        <h4>Structure</h4>
+        <p>Build dataset adapters and a common schema without losing source context.</p>
+        <small>GeoPandas / Rasterio / Shapely</small>
+      </div>
+    </li>
+    <li>
+      <span class="step-number">03</span>
+      <div>
+        <h4>Verify</h4>
+        <p>Check dimensions, coordinate systems, class mappings, and exported annotations.</p>
+        <small>pytest / GeoJSON / OpenCV</small>
+      </div>
+    </li></ol>
+      <div class="route-evidence">
+        <span>See it in my work</span>
+
+    <a href="#project-disasterbench">
+      DisasterBench &amp; Annotation Toolkit <span aria-hidden="true">↗</span>
+    </a>
+    <a href="#project-referral">
+      Clinical referral taxonomy <span aria-hidden="true">↗</span>
+    </a>
+      </div>
+    </article>
+    <article class="workbench-panel" id="route-prediction" data-route="prediction">
+      <div class="route-introduction">
+        <p class="route-label">02 / A prediction</p>
+        <h3>Build the model. Then question it.</h3>
+        <p>My healthcare work includes patient-grouped splits, held-out evaluation, and explanations. A reported score needs the context around it.</p>
+      </div>
+      <ol class="route-steps">
+    <li>
+      <span class="step-number">01</span>
+      <div>
+        <h4>Establish a baseline</h4>
+        <p>Define the target, prepare features, and choose a split that respects the data.</p>
+        <small>scikit-learn / Pandas / Statistics</small>
+      </div>
+    </li>
+    <li>
+      <span class="step-number">02</span>
+      <div>
+        <h4>Compare</h4>
+        <p>Train, tune, and compare models against the same evaluation setup.</p>
+        <small>XGBoost / LightGBM / Optuna</small>
+      </div>
+    </li>
+    <li>
+      <span class="step-number">03</span>
+      <div>
+        <h4>Explain</h4>
+        <p>Inspect feature contributions and failure cases, then record the experiment.</p>
+        <small>SHAP / MLflow / Model evaluation</small>
+      </div>
+    </li></ol>
+      <div class="route-evidence">
+        <span>See it in my work</span>
+
+    <a href="#project-waiting-time">
+      Hospital waiting-time prediction <span aria-hidden="true">↗</span>
+    </a>
+    <a href="#project-icu">
+      ICU decision-support capstone <span aria-hidden="true">↗</span>
+    </a>
+      </div>
+    </article>
+    <article class="workbench-panel" id="route-retrieval" data-route="retrieval">
+      <div class="route-introduction">
+        <p class="route-label">03 / A search tool</p>
+        <h3>Get from a question to its evidence.</h3>
+        <p>Keyword matching and semantic retrieval solve different parts of the problem. My retrieval projects make the supporting text available for inspection.</p>
+      </div>
+      <ol class="route-steps">
+    <li>
+      <span class="step-number">01</span>
+      <div>
+        <h4>Prepare</h4>
+        <p>Clean the text and preserve useful document or section boundaries.</p>
+        <small>Python / NLP / Pandas</small>
+      </div>
+    </li>
+    <li>
+      <span class="step-number">02</span>
+      <div>
+        <h4>Retrieve</h4>
+        <p>Use lexical or embedding-based search and reusable vector indexes.</p>
+        <small>TF-IDF / Sentence Transformers / FAISS</small>
+      </div>
+    </li>
+    <li>
+      <span class="step-number">03</span>
+      <div>
+        <h4>Ground</h4>
+        <p>In SmartHire and the ICU capstone, connect generated outputs to retrieved evidence.</p>
+        <small>Ollama / RAG / LangGraph / DeepEval</small>
+      </div>
+    </li></ol>
+      <div class="route-evidence">
+        <span>See it in my work</span>
+
+    <a href="#project-hybridrag">
+      Complaint search pipeline <span aria-hidden="true">↗</span>
+    </a>
+    <a href="#project-smarthire">
+      SmartHire AI <span aria-hidden="true">↗</span>
+    </a>
+      </div>
+    </article>
+    <article class="workbench-panel" id="route-delivery" data-route="delivery">
+      <div class="route-introduction">
+        <p class="route-label">04 / Something people can use</p>
+        <h3>Give the work a usable front door.</h3>
+        <p>An API, a small application, or a dashboard: the right output depends on who needs to use it. These are the delivery tools used in my projects.</p>
+      </div>
+      <ol class="route-steps">
+    <li>
+      <span class="step-number">01</span>
+      <div>
+        <h4>Expose</h4>
+        <p>Make model inference or analysis available through an application or endpoint.</p>
+        <small>FastAPI / Streamlit</small>
+      </div>
+    </li>
+    <li>
+      <span class="step-number">02</span>
+      <div>
+        <h4>Make repeatable</h4>
+        <p>Keep configuration explicit, add tests, and package the environment.</p>
+        <small>Docker / pytest / GitHub Actions</small>
+      </div>
+    </li>
+    <li>
+      <span class="step-number">03</span>
+      <div>
+        <h4>Communicate</h4>
+        <p>Present trends and KPIs in a form that supports an operational decision.</p>
+        <small>Power BI / Excel / SQL</small>
+      </div>
+    </li></ol>
+      <div class="route-evidence">
+        <span>See it in my work</span>
+
+    <a href="#project-smarthire">
+      Local-first CV application <span aria-hidden="true">↗</span>
+    </a>
+    <a href="#project-sales">
+      SQL sales &amp; customer insights <span aria-hidden="true">↗</span>
+    </a>
+      </div>
+    </article></div>
+      </div>
+
+    <details class="tool-index">
+      <summary>
+        Looking for a specific tool?
+        <span>Browse the full toolkit <span aria-hidden="true">+</span></span>
+      </summary>
+      <div class="tool-index-grid">
+
+          <div>
+            <h3>Programming</h3>
+            <p>Python, SQL, Java</p>
+          </div>
+          <div>
+            <h3>Machine learning</h3>
+            <p>scikit-learn, XGBoost, LightGBM, PyTorch, TensorFlow, Model evaluation</p>
+          </div>
+          <div>
+            <h3>AI &amp; NLP</h3>
+            <p>LLMs, RAG, LangGraph, Sentence Transformers, FAISS, SHAP, Prompt evaluation</p>
+          </div>
+          <div>
+            <h3>Analytics</h3>
+            <p>Pandas, NumPy, Power BI, Excel, Statistics, Feature engineering, Dashboard development</p>
+          </div>
+          <div>
+            <h3>Engineering &amp; deployment</h3>
+            <p>FastAPI, Streamlit, MLflow, Optuna, Ollama, Docker, GitHub Actions, pytest</p>
+          </div>
+          <div>
+            <h3>Geospatial &amp; research</h3>
+            <p>Rasterio, GeoPandas, Shapely, OpenCV, GeoJSON, Git, Linux, Jupyter, BigQuery</p>
+          </div>
+      </div>
+    </details>
+    </section>
+    <section class="section" id="achievements"><div class="section-heading"><p class="eyebrow">Beyond projects</p><h2>A few other parts of the story.</h2></div><div class="achievement-grid"><article class="content-card"><h3>Hackathons &amp; competitions</h3><p>Participated in Microsoft Datathon, Carnegie Mellon Reboot the Earth, Salesforce Hackathon, and QIC Hackathon.</p></article><article class="content-card"><h3>Certifications</h3><p>Palo Alto Networks Cybersecurity Foundations, CITI Biomedical Responsible Conduct of Research, and CITI Data or Specimens Only Research.</p></article><article class="content-card"><h3>Languages &amp; people</h3><p>Bengali is my native language. I also speak English, Hindi, and Urdu, with basic working proficiency in Arabic.</p></article></div></section>
+    <section class="section contact-section" id="contact"><div class="contact-card">
+    <div><p class="eyebrow">Contact</p><h2>Let’s connect.</h2><p>I’m interested in AI, data science, analytics, and research opportunities. You can also find my customer service and operations experience in the second résumé below.</p>
+    <div class="resume-links"><a class="resume-link" href="assets/documents/Mohd_Soad_Bin_Bashar_Data_Science.pdf">Data science &amp; AI résumé<span aria-hidden="true"> ↗</span></a><a class="resume-link" href="assets/documents/Mohd_Soad_Bin_Bashar_Sales_Operations.pdf">Sales &amp; operations résumé<span aria-hidden="true"> ↗</span></a></div></div>
+    <address class="contact-details"><a href="mailto:basharsoad@gmail.com">basharsoad@gmail.com</a><a href="tel:+97466779754">+974 66779754</a><span>Doha, Qatar</span><div class="contact-socials"><a class="" href="https://www.linkedin.com/in/mohd-soad-bin-bashar-37a915302/" target="_blank" rel="noopener noreferrer">LinkedIn<span aria-hidden="true"> ↗</span></a><a class="" href="https://github.com/syambashar10" target="_blank" rel="noopener noreferrer">GitHub<span aria-hidden="true"> ↗</span></a></div></address>
+  </div></section>
+  </main>
+  <footer class="site-footer"><p>© <span id="year">2026</span> Mohd Soad Bin Bashar</p><div><a class="" href="https://github.com/syambashar10/syambashar10.github.io" target="_blank" rel="noopener noreferrer">Site source<span aria-hidden="true"> ↗</span></a><a href="#home">Back to top ↑</a></div></footer>
+</body>
 </html>

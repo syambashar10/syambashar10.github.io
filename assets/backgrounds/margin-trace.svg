@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="1120" viewBox="0 0 100 1120" fill="none">
+  <!-- Pencil-like registration marks; intentionally decorative, not a chart. -->
+  <g stroke="#7c97b0" stroke-width="1" opacity=".4">
+    <path d="M50 0v1120" stroke-dasharray="1 9"/>
+    <path d="M43 82h14m-7-7v14M43 930h14m-7-7v14"/>
+    <path d="M50 162v90l24 31v123l-24 28v164"/>
+    <path d="M50 220 27 243v90l23 27"/>
+    <circle cx="50" cy="162" r="3" fill="#f7f9fc"/>
+    <circle cx="74" cy="337" r="3" fill="#f7f9fc"/>
+    <circle cx="50" cy="598" r="3" fill="#f7f9fc"/>
+    <path d="M31 717h38m-38 6h24m-24 6h33m-33 6h18M36 1028h28m-28 6h19"/>
+  </g>
+  <path d="M47 593h6v10h-6zM26 242h3v12h-3z" fill="#a65030" opacity=".42"/>
+</svg>
