@@ -15,8 +15,8 @@ CASES = (
 )
 
 def assert_equal(expected, actual, path="$"):
-    if isinstance(expected, float):
-        if not isinstance(actual, (float, int)) or not math.isclose(expected, actual, rel_tol=1e-6, abs_tol=1e-6):
+    if type(expected) in (int, float) and type(actual) in (int, float):
+        if (expected != actual if type(expected) is int and type(actual) is int else not math.isclose(expected, actual, rel_tol=1e-6, abs_tol=1e-6)):
             raise AssertionError(f"{path}: {expected!r} != {actual!r}")
     elif isinstance(expected, dict):
         if not isinstance(actual, dict) or expected.keys() != actual.keys():
