@@ -1,0 +1,31 @@
+name: GateShift
+on:
+  push:
+    paths: ['projects/gateshift/**', '.github/workflows/gateshift.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: projects/gateshift
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          node --test test.mjs
+          node benchmark.mjs > /tmp/actual
+          diff results.json /tmp/actual
+          docker build -t gateshift:local .
+          pip install playwright
+          playwright install --with-deps chromium
+          docker run -d -p 127.0.0.1:8080:8080 gateshift:local
+          sleep 2
+          python smoke.py

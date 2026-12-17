@@ -1,0 +1,26 @@
+[
+  {
+    "scenario": "Normal arrival",
+    "fixed": 2162.67,
+    "last": 1416.8,
+    "model": 1342.98
+  },
+  {
+    "scenario": "Metro surge",
+    "fixed": 16781.1,
+    "last": 7837.55,
+    "model": 7474.21
+  },
+  {
+    "scenario": "West slowdown",
+    "fixed": 9229.9,
+    "last": 7532.08,
+    "model": 7301.52
+  },
+  {
+    "scenario": "Late coaches",
+    "fixed": 7263.8,
+    "last": 2273.42,
+    "model": 2102.18
+  }
+]

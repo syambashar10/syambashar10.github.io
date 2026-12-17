@@ -1,0 +1,30 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: gateshift
+spec:
+  replicas: 2
+  selector:
+    matchLabels: {app: gateshift}
+  template:
+    metadata:
+      labels: {app: gateshift}
+    spec:
+      containers:
+        - name: replay
+          image: gateshift:local
+          imagePullPolicy: IfNotPresent
+          ports: [{containerPort: 8080}]
+          readinessProbe:
+            httpGet: {path: /health, port: 8080}
+          resources:
+            requests: {cpu: 50m, memory: 64Mi}
+            limits: {cpu: 500m, memory: 192Mi}
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: gateshift
+spec:
+  selector: {app: gateshift}
+  ports: [{port: 80, targetPort: 8080}]
