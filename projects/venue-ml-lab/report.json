@@ -1,0 +1,130 @@
+{
+  "word": {
+    "n": 40,
+    "top1": 30,
+    "mrr": 0.75,
+    "misses": [
+      [
+        "acess badg",
+        "access",
+        []
+      ],
+      [
+        "parkin permt",
+        "parking",
+        []
+      ],
+      [
+        "reservaton",
+        "booking",
+        []
+      ],
+      [
+        "loadng baay",
+        "delivery",
+        []
+      ],
+      [
+        "microphne",
+        "audio",
+        []
+      ],
+      [
+        "missing wallet",
+        "lost",
+        []
+      ],
+      [
+        "wi-fi passwrd",
+        "wifi",
+        []
+      ],
+      [
+        "dietry",
+        "food",
+        []
+      ],
+      [
+        "chairss",
+        "seating",
+        []
+      ],
+      [
+        "re fund",
+        "refund",
+        []
+      ]
+    ],
+    "unsupported_matches": []
+  },
+  "combined": {
+    "n": 40,
+    "top1": 34,
+    "mrr": 0.85,
+    "misses": [
+      [
+        "acess badg",
+        "access",
+        []
+      ],
+      [
+        "loadng baay",
+        "delivery",
+        []
+      ],
+      [
+        "missing wallet",
+        "lost",
+        []
+      ],
+      [
+        "dietry",
+        "food",
+        []
+      ],
+      [
+        "chairss",
+        "seating",
+        []
+      ],
+      [
+        "re fund",
+        "refund",
+        []
+      ]
+    ],
+    "unsupported_matches": []
+  },
+  "ambiguous_top_two": {
+    "parking or refund": [
+      [
+        0.261303,
+        "refund"
+      ],
+      [
+        0.245807,
+        "parking"
+      ]
+    ],
+    "booking and seating": [
+      [
+        0.224258,
+        "booking"
+      ],
+      [
+        0.223019,
+        "seating"
+      ]
+    ],
+    "lost payment receipt": [
+      [
+        0.483786,
+        "refund"
+      ],
+      [
+        0.183297,
+        "lost"
+      ]
+    ]
+  }
+}
